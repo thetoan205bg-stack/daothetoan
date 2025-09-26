@@ -1,0 +1,16 @@
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\bin\Release\QLB_LapTop.exe.config
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\bin\Release\QLB_LapTop.exe
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\bin\Release\QLB_LapTop.pdb
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\bin\Release\QLB_LapTop.xml
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\obj\Release\QLB_LapTop.vbproj.AssemblyReference.cache
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\obj\Release\QLB_LapTop.DangNhap.resources
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\obj\Release\QLB_LapTop.KhachHang.resources
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\obj\Release\QLB_LapTop.NhanVien.resources
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\obj\Release\QLB_LapTop.QuenMK.resources
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\obj\Release\QLB_LapTop.TaoTK.resources
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\obj\Release\QLB_LapTop.Resources.resources
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\obj\Release\QLB_LapTop.vbproj.GenerateResource.cache
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\obj\Release\QLB_LapTop.vbproj.CoreCompileInputs.cache
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\obj\Release\QLB_LapTop.exe
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\obj\Release\QLB_LapTop.xml
+C:\Users\Hi\OneDrive\Máy tính\QLB_LapTop\obj\Release\QLB_LapTop.pdb
